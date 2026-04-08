@@ -30,3 +30,5 @@ This will compile the Java logic and assert all unit test metrics.
 - **Unit Tests:** `src/test/java/com/quiz`
 - **DevOps/Docker:** `Dockerfile` & `.github/workflows`
 - **Kubernetes Resources:** `k8s/`
+
+© sooriyamoorthy0107.
